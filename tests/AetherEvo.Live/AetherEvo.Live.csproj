@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>AetherEvo.Live</RootNamespace>
+    <ApplicationManifest>..\..\src\AetherEvo.Shell\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\AetherEvo.Hands\AetherEvo.Hands.csproj" />
+  </ItemGroup>
+</Project>

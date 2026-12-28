@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>AetherEvoCore</AssemblyName>
+    <ApplicationIcon>..\..\assets\aether-evo.ico</ApplicationIcon>
+    <RootNamespace>AetherEvo.Service</RootNamespace>
+    <ApplicationManifest>..\AetherEvo.Shell\app.manifest</ApplicationManifest>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>true</ConcurrentGarbageCollection>
+    <TieredPGO>true</TieredPGO>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="org.k2fsa.sherpa.onnx" Version="2.0.4" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.*" />
+    <ProjectReference Include="..\AetherEvo.Core\AetherEvo.Core.csproj" />
+    <ProjectReference Include="..\AetherEvo.Hands\AetherEvo.Hands.csproj" />
+    <InternalsVisibleTo Include="AetherEvo.Tests" />
+  </ItemGroup>
+</Project>

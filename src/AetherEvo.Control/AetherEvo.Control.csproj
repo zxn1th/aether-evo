@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>AetherEvoSettings</AssemblyName>
+    <ApplicationIcon>..\..\assets\aether-evo.ico</ApplicationIcon>
+    <RootNamespace>AetherEvo.Control</RootNamespace>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>..\AetherEvo.Shell\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="..\..\assets\fonts\Anek.ttf" Link="Anek.ttf" />
+    <PackageReference Include="QRCoder" Version="1.*" />
+    <ProjectReference Include="..\AetherEvo.Core\AetherEvo.Core.csproj" />
+  </ItemGroup>
+</Project>
